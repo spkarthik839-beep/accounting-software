@@ -1,0 +1,100 @@
+/**
+ * POS Mock Data
+ */
+export const posProducts = [
+  {
+    id: '1',
+    name: 'Laptop',
+    sku: 'SKU-001',
+    barcode: '1234567890123',
+    price: 45000,
+    gst: 18,
+    stock: 15,
+    category: 'Electronics',
+  },
+  {
+    id: '2',
+    name: 'Mouse',
+    sku: 'SKU-002',
+    barcode: '1234567890124',
+    price: 500,
+    gst: 12,
+    stock: 100,
+    category: 'Electronics',
+  },
+  {
+    id: '3',
+    name: 'Keyboard',
+    sku: 'SKU-003',
+    barcode: '1234567890125',
+    price: 1500,
+    gst: 12,
+    stock: 50,
+    category: 'Electronics',
+  },
+  {
+    id: '4',
+    name: 'Monitor',
+    sku: 'SKU-004',
+    barcode: '1234567890126',
+    price: 12000,
+    gst: 18,
+    stock: 20,
+    category: 'Electronics',
+  },
+  {
+    id: '5',
+    name: 'USB Cable',
+    sku: 'SKU-005',
+    barcode: '1234567890127',
+    price: 150,
+    gst: 5,
+    stock: 200,
+    category: 'Accessories',
+  },
+  {
+    id: '6',
+    name: 'HDMI Cable',
+    sku: 'SKU-006',
+    barcode: '1234567890128',
+    price: 200,
+    gst: 5,
+    stock: 150,
+    category: 'Accessories',
+  },
+  {
+    id: '7',
+    name: 'Webcam',
+    sku: 'SKU-007',
+    barcode: '1234567890129',
+    price: 2500,
+    gst: 12,
+    stock: 30,
+    category: 'Electronics',
+  },
+  {
+    id: '8',
+    name: 'Headphones',
+    sku: 'SKU-008',
+    barcode: '1234567890130',
+    price: 3000,
+    gst: 12,
+    stock: 45,
+    category: 'Electronics',
+  },
+];
+
+export const paymentMethods = [
+  { id: 'cash', label: 'Cash', icon: 'Banknote' },
+  { id: 'upi', label: 'UPI', icon: 'Smartphone' },
+  { id: 'card', label: 'Card', icon: 'CreditCard' },
+  { id: 'credit', label: 'Credit', icon: 'Wallet' },
+];
+
+export const customers = [
+  { id: '1', name: 'Walk-in Customer' },
+  { id: '2', name: 'John Doe' },
+  { id: '3', name: 'Jane Smith' },
+  { id: '4', name: 'ABC Store' },
+  { id: '5', name: 'XYZ Retail' },
+];
